@@ -1,0 +1,6 @@
+{
+  "name": "MOOSA",
+  "description": "Playful, permission-gated security testing workbench with autonomous scan agents, interactive attack surface mapping, sandboxed proof bundles, and compliance reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
