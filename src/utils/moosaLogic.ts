@@ -12,7 +12,14 @@ import {
 export function parseAllowedDomains(input: string): string[] {
   return input
     .split(',')
-    .map((d) => d.trim().toLowerCase().replace(/^https?:\/\//, '').split('/')[0])
+    .map((d) =>
+      d
+        .trim()
+        .toLowerCase()
+        .replace(/^https?:\/\//, '')
+        .split('/')[0]
+        .split(':')[0]
+    )
     .filter((d, idx, arr) => Boolean(d) && arr.indexOf(d) === idx);
 }
 
